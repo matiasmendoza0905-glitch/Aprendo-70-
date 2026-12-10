@@ -1,0 +1,58 @@
+Fotos de los rompecabezas de APRENDO
+=====================================
+
+Todas vienen de Wikimedia Commons y tienen licencia libre. Cada foto se
+recortó en cuadrado y se redujo a 1000 x 1000 px para el juego. Las fotos
+con licencia CC BY-SA se comparten con la misma licencia.
+
+llama.jpg
+  Llama en la Laguna Colorada (Bolivia). Autor: kallerna. Licencia CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Lama_glama_Laguna_Colorada_2.jpg
+
+machupicchu.jpg
+  Machu Picchu, Perú. Autor: Diego Delso. Licencia CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Per%C3%BA,_2015-07-30,_DD_47.JPG
+
+girasol.jpg
+  Girasol (Helianthus). Autor: böhringer friedrich. Licencia CC BY-SA 2.5
+  https://commons.wikimedia.org/wiki/File:Sonnenblume_Helianthus_1.JPG
+
+perro.jpg
+  Perro "Tapsi". Autor: Timothy A. Gonsalves. Licencia CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Tapsi_Portrait_Balamuri_Coorg_Feb24_D72_25969.jpg
+
+gato.jpg
+  Gatito atigrado dorado y blanco. Autora: Marie-Lan Nguyen. Licencia CC BY 2.5
+  https://commons.wikimedia.org/wiki/File:Golden_tabby_and_white_kitten_n01.jpg
+
+guacamayo.jpg
+  Guacamayo rojo (Ara macao). Autor: Charles J. Sharp. Licencia CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Scarlet_macaw_(Ara_macao_cyanopterus)_head_Copan.jpg
+
+leon.jpg
+  León macho (Panthera leo). Autor: Charles J. Sharp. Licencia CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_male_6y.jpg
+
+elefante.jpg
+  Elefanta africana con su cría. Autor: Charles J. Sharp. Licencia CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:African_bush_elephants_(Loxodonta_africana)_female_with_six-week-old_baby.jpg
+
+frutas.jpg
+  Puesto de frutas en un mercado de Barcelona. Autor: Daderot. Licencia CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Fruit_Stall_in_Barcelona_Market.jpg
+
+playa.jpg
+  Playa con árbol de mangle, isla Havelock. Autor: Vyacheslav Argenberg. Licencia CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Havelock_Island,_Mangrove_tree_on_the_beach,_Andaman_Islands.jpg
+
+mariposa.jpg
+  Mariposa monarca (Danaus plexippus). Autor: Thomas Bresson. Licencia CC BY 2.0
+  https://commons.wikimedia.org/wiki/File:ComputerHotline_-_Danaus_plexippus_(by)_(3).jpg
+
+Textos de las licencias:
+  CC BY 2.0     https://creativecommons.org/licenses/by/2.0/
+  CC BY 2.5     https://creativecommons.org/licenses/by/2.5/
+  CC BY 4.0     https://creativecommons.org/licenses/by/4.0/
+  CC BY-SA 2.5  https://creativecommons.org/licenses/by-sa/2.5/
+  CC BY-SA 3.0  https://creativecommons.org/licenses/by-sa/3.0/
+  CC BY-SA 4.0  https://creativecommons.org/licenses/by-sa/4.0/
